@@ -11,6 +11,25 @@ body {
   font-optical-sizing: auto;
 }
 
+ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+ul li a {
+  text-decoration: none;
+  color: #f9faf8;
+}
+
 .header {
   background-color: #1f2937;
+  color: #f9faf8;
+  padding: 20px 60px;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
